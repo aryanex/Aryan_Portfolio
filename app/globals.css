@@ -4,18 +4,71 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #333333;
+  --primary: #522ffe;
+  --card: #ffffff;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.dark {
+  --background: #030304;
+  --foreground: #ffffff;
+  --primary: #522ffe;
+  --card: #1d1d1d;
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+@keyframes gradientAnimation {
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 600% 0%;
+  }
+}
+
+/* 🔹 Floating animation keyframes */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+@layer components {
+  .card-shadow {
+    @apply shadow-[0_3px_10px_rgb(0,0,0,0.2)];
+  }
+
+  .circle-icon {
+    @apply flex items-center justify-center rounded-full w-11 h-11 md:w-14 md:h-14 bg-[#f4ebff] bg-opacity-[12%] absolute;
+    animation: float 3s ease-in-out infinite; /* 🔹 apply animation to whole circle */
+  }
+
+  /* 🔹 Stagger delays for natural floating */
+  .circle-icon:nth-child(1) { animation-delay: 0s; }
+  .circle-icon:nth-child(2) { animation-delay: 0.5s; }
+  .circle-icon:nth-child(3) { animation-delay: 1s; }
+  .circle-icon:nth-child(4) { animation-delay: 1.5s; }
+  .circle-icon:nth-child(5) { animation-delay: 2s; }
+  .circle-icon:nth-child(6) { animation-delay: 2.5s; }
+
+  .highlight {
+    @apply bg-primary text-white px-5 rounded-[4px];
+  }
+
+  .section-contents {
+    @apply w-full flex flex-col items-center gap-10 md:gap-[50px];
+  }
+
+  .card {
+    @apply bg-card rounded-lg card-shadow;
+  }
+
+  .contact-button {
+    @apply p-1.5 rounded-md card-shadow flex items-center justify-center w-8 h-8;
+  }
 }

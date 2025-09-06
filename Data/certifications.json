@@ -1,0 +1,26 @@
+[
+  {
+    "image": "/certificate_1.jpg",
+    "title": "Web Development",
+    "company": "Coursera",
+    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+  },
+  {
+    "image": "/certificate_2.jpg",
+    "title": "Data Science",
+    "company": "edX",
+    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+  },
+  {
+    "image": "/certificate_3.jpg",
+    "title": "Machine Learning",
+    "company": "Udacity",
+    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+  },
+  {
+    "image": "/certificate_4.jpg",
+    "title": "Cloud Computing",
+    "company": "Pluralsight",
+    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+  }
+]

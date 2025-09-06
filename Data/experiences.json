@@ -1,0 +1,23 @@
+[
+    {
+        "image": "/company_1.png",
+        "company": "Command R",
+        "role": "Software Engineer",
+        "description": "Worked on various web development projects using modern frameworks and technologies.",
+        "dates": "2020 - Present"
+    },
+    {
+        "image": "/company_2.png",
+        "company": "Tech Solutions",
+        "role": "Junior Developer",
+        "description": "Assisted in the development and maintenance of client websites and applications.",
+        "dates": "2018 - 2019"
+    },
+    {
+        "image": "/company_3.png",
+        "company": "Web Innovators",
+        "role": "Intern",
+        "description": "Gained hands-on experience in web development and collaborated with senior developers.",
+        "dates": "2018 - 2018"
+    }
+]

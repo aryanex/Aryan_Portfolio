@@ -1,0 +1,39 @@
+[
+    {
+      "name": "Java",
+      "icon": "/java_icon.png"
+    },
+    {
+      "name": "Typescript",
+      "icon": "/typescript_icon.png"
+    },
+    {
+      "name": "Next JS",
+      "icon": "/next_js.png"
+    },
+    {
+      "name": "Node JS",
+      "icon": "/nodejs_icon.png"
+    },
+    {
+      "name": "CSS",
+      "icon": "/css_icon.png"
+    },
+    {
+      "name": "Javascript",
+      "icon": "/javascript_icon.png"
+    },
+    {
+        "name": "HTML",
+        "icon": "/html_icon.png"
+    },
+    {
+      "name": "Tailwind CSS",
+      "icon": "/tailwindcss_icon.png"
+    },
+    {
+      "name": "Python",
+      "icon": "/python_icon.png"
+    }
+]
+  
