@@ -1,26 +1,50 @@
 [
   {
-    "image": "/certificate_1.jpg",
-    "title": "Web Development",
-    "company": "Coursera",
-    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+    "image": "/Prompt Engineering for Everyone.jpg",
+    "title": "Prompt Engineering for Everyone",
+    "company": "Cognitive Class (IBM Skills Network)",
+    "description": "Successfully completed a course on prompt engineering for AI, demonstrating proficiency in crafting effective prompts to guide and optimize AI responses."
   },
   {
-    "image": "/certificate_2.jpg",
-    "title": "Data Science",
-    "company": "edX",
-    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+    "image": "/Javascript and React Mastery.png",
+    "title": "JavaScript and React JS Mastery",
+    "company": "30 Days Coding",
+    "description": "Completed a course focused on mastering JavaScript and React JS, building a strong foundation in modern web development frameworks."
   },
   {
-    "image": "/certificate_3.jpg",
-    "title": "Machine Learning",
-    "company": "Udacity",
-    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+    "image": "/Machine Learning with Python.jpg",
+    "title": "Machine Learning Using Python",
+    "company": "Simplilearn",
+    "description": "Successfully completed a course on machine learning using Python, demonstrating skills in developing and implementing machine learning models."
   },
   {
-    "image": "/certificate_4.jpg",
-    "title": "Cloud Computing",
-    "company": "Pluralsight",
-    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+    "image": "/Data Analysis with Python.jpg",
+    "title": "Data Analysis with Python Zero to Hero",
+    "company": "LetsUpgrade",
+    "description": "Completed a comprehensive 5-day course on data analysis with Python, gaining practical skills for data manipulation and analysis."
+  },
+  {
+    "image": "/Java Programming.jpg",
+    "title": "Java Programming",
+    "company": "Simplilearn",
+    "description": "Successfully completed an online course in Java programming, showcasing a strong understanding of fundamental programming concepts and principles."
+  },
+  {
+    "image": "/Supervised Machine Learning.jpg",
+    "title": "Supervised Machine Learning: Regression and Classification",
+    "company": "DeepLearning.AI (Coursera)",
+    "description": "Completed an online course from Stanford University on supervised machine learning, with a focus on regression and classification algorithms."
+  },
+  {
+    "image": "/Advanced Software Engineering Job Simulation.jpg",
+    "title": "Advanced Software Engineering Job Simulation",
+    "company": "Walmart Global Tech (Forage)",
+    "description": "Completed a virtual job simulation, gaining practical experience in advanced data structures, software architecture, relational database design, and data wrangling."
+  },
+  {
+    "image": "/Front-End Software Engineering Job.jpg",
+    "title": "Front-End Software Engineering Job Simulation",
+    "company": "Skyscanner (Forage)",
+    "description": "Completed a virtual job simulation, gaining hands-on experience by creating a Backpack React Web App and applying front-end development skills."
   }
 ]
