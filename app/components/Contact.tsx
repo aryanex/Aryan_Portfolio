@@ -75,17 +75,33 @@ const Contact = () => {
               </a>
               <a href="https://linkedin.com/in/aryanmane-/" className="contact-button">
                 <Image
-                  src="/linkedin_dark_icon.svg"
+                  src="/linkedin_dark2.png"
                   alt="LinkedIn Icon"
-                  height={15}
-                  width={17}
+                  height={16}
+                  width={19}
                   className="hidden dark:block"
                 />
                 <Image
-                  src="/linkedin_icon.svg"
+                  src="/linkedin_light2.png"
                   alt="LinkedIn Icon"
                   height={15}
                   width={17}
+                  className="dark:hidden"
+                />
+              </a>
+              <a href="https://instagram.com/aryanmane" className="contact-button">
+                <Image
+                  src="/instagram_dark.png"
+                  alt="Instagram Icon"
+                  height={16}
+                  width={16}
+                  className="hidden dark:block"
+                />
+                <Image
+                  src="/instagram_light.png"
+                  alt="Instagram Icon"
+                  height={16}
+                  width={16}
                   className="dark:hidden"
                 />
               </a>
